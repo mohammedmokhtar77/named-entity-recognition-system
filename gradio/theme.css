@@ -1,0 +1,877 @@
+/* 
+   SaaS Dashboard Premium Theme for Gradio NER Application
+   Colors:
+     - Deep Navy: #0F172A (Text headers, dark states, background gradients)
+     - Emerald Green: #10B981 (Primary CTA buttons, success states, PER badges)
+     - Soft White: #F8FAFC (Global background)
+     - Slate Gray: #334155 (Subheadings, standard text, borders)
+*/
+/* --- Global Overrides & Page Container --- */
+body {
+    background-color: #F8FAFC !important;
+    font-family: 'Inter', ui-sans-serif, system-ui, -apple-system, sans-serif !important;
+}
+
+.gradio-container {
+    max-width: 1750px !important;
+    width: 96% !important;
+    margin: 2rem auto !important;
+    padding: 0 1rem !important;
+    background-color: #F8FAFC !important;
+}
+
+/* --- Block Card Styling --- */
+.gradio-container .block {
+    background: #ffffff !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 16px !important;
+    padding: 1.5rem !important;
+    box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.03), 0 2px 4px -2px rgba(15, 23, 42, 0.03) !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.gradio-container .block:hover {
+    box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.05), 0 4px 6px -4px rgba(15, 23, 42, 0.05) !important;
+}
+
+/* --- Input Area Focus Effects --- */
+.gradio-container textarea {
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 10px !important;
+    font-size: 1rem !important;
+    line-height: 1.6 !important;
+    color: #0F172A !important;
+    padding: 12px 16px !important;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.gradio-container textarea:focus {
+    border-color: #10B981 !important;
+    box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.12) !important;
+}
+
+/* --- Premium Buttons Styling --- */
+#analyze-btn {
+    background-color: #10B981 !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    font-size: 0.95rem !important;
+    padding: 12px 24px !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.2), 0 2px 4px -1px rgba(16, 185, 129, 0.1) !important;
+}
+
+#analyze-btn:hover {
+    background-color: #0D9488 !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 8px 12px -1px rgba(16, 185, 129, 0.3), 0 4px 6px -1px rgba(16, 185, 129, 0.15) !important;
+}
+
+#analyze-btn:active {
+    transform: translateY(0px) !important;
+}
+
+#clear-btn {
+    background-color: transparent !important;
+    color: #475569 !important;
+    border: 1px solid #CBD5E1 !important;
+    border-radius: 10px !important;
+    font-weight: 500 !important;
+    font-size: 0.95rem !important;
+    padding: 12px 24px !important;
+    transition: all 0.2s ease !important;
+}
+
+#clear-btn:hover {
+    background-color: #F1F5F9 !important;
+    border-color: #94A3B8 !important;
+    color: #0F172A !important;
+}
+
+/* --- Hero Banner Section --- */
+.hero-container {
+    background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+    color: #ffffff;
+    border-radius: 16px;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.12);
+    position: relative;
+    overflow: hidden;
+    animation: slideDown 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.hero-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(16, 185, 129, 0.12);
+    border: 1px solid rgba(16, 185, 129, 0.25);
+    color: #10B981;
+    padding: 0.3rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.25rem;
+}
+
+.hero-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #10B981;
+    border-radius: 50%;
+    display: inline-block;
+    animation: pulse-glow 2s infinite;
+}
+
+.hero-title {
+    font-size: 2.25rem !important;
+    font-weight: 800 !important;
+    color: #ffffff !important;
+    margin: 0 0 0.75rem 0 !important;
+    letter-spacing: -0.025em;
+}
+
+.hero-description {
+    font-size: 1.05rem !important;
+    color: #94A3B8 !important;
+    max-width: 750px;
+    margin: 0 0 1.75rem 0 !important;
+    line-height: 1.6 !important;
+}
+
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: #E2E8F0;
+    padding: 0.4rem 0.85rem;
+    border-radius: 8px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.badge:hover {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(255, 255, 255, 0.15);
+    transform: translateY(-1px);
+}
+
+.badge svg {
+    color: #94A3B8;
+}
+
+.badge-accuracy {
+    border-color: rgba(16, 185, 129, 0.25) !important;
+    color: #10B981 !important;
+    background: rgba(16, 185, 129, 0.06) !important;
+}
+
+.badge-accuracy svg {
+    color: #10B981 !important;
+}
+
+/* --- Legend Indicator Section --- */
+.legend-container {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1.25rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.legend-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.legend-person {
+    background-color: #10B981;
+    box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.15);
+}
+
+.legend-organization {
+    background-color: #3B82F6;
+    box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.15);
+}
+
+.legend-location {
+    background-color: #F97316;
+    box-shadow: 0 0 0 2px rgba(249, 115, 22, 0.15);
+}
+
+.legend-miscellaneous {
+    background-color: #8B5CF6;
+    box-shadow: 0 0 0 2px rgba(139, 92, 246, 0.15);
+}
+
+.legend-text {
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #475569;
+}
+
+/* --- Gradio HighlightedText Component Overrides --- */
+.gradio-container .highlighted-text {
+    background-color: #ffffff !important;
+    border: 1px solid #E2E8F0 !important;
+    border-radius: 12px !important;
+    padding: 1.25rem !important;
+    line-height: 1.85 !important;
+    font-size: 1.05rem !important;
+    box-shadow: inset 0 2px 4px 0 rgba(15, 23, 42, 0.02) !important;
+}
+
+/* Overriding individual highlight spans (uses important to force design over Gradio's internal styles) */
+.gradio-container span.hl[data-label="Person"] {
+    background-color: rgba(16, 185, 129, 0.12) !important;
+    color: #065F46 !important;
+    border: 1px solid rgba(16, 185, 129, 0.3) !important;
+    border-radius: 6px !important;
+    padding: 2px 6px !important;
+    margin: 0 2px !important;
+    font-weight: 500 !important;
+}
+
+.gradio-container span.hl[data-label="Organization"] {
+    background-color: rgba(59, 130, 246, 0.12) !important;
+    color: #1E40AF !important;
+    border: 1px solid rgba(59, 130, 246, 0.3) !important;
+    border-radius: 6px !important;
+    padding: 2px 6px !important;
+    margin: 0 2px !important;
+    font-weight: 500 !important;
+}
+
+.gradio-container span.hl[data-label="Location"] {
+    background-color: rgba(249, 115, 22, 0.12) !important;
+    color: #9A3412 !important;
+    border: 1px solid rgba(249, 115, 22, 0.3) !important;
+    border-radius: 6px !important;
+    padding: 2px 6px !important;
+    margin: 0 2px !important;
+    font-weight: 500 !important;
+}
+
+.gradio-container span.hl[data-label="Miscellaneous"] {
+    background-color: rgba(139, 92, 246, 0.12) !important;
+    color: #6B21A8 !important;
+    border: 1px solid rgba(139, 92, 246, 0.3) !important;
+    border-radius: 6px !important;
+    padding: 2px 6px !important;
+    margin: 0 2px !important;
+    font-weight: 500 !important;
+}
+
+/* Badge Label Styles inside highlights */
+.gradio-container .hl span.hl-label,
+.gradio-container span.hl-label {
+    font-size: 0.65rem !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    font-weight: 700 !important;
+    margin-left: 6px !important;
+    padding: 1px 4px !important;
+    border-radius: 4px !important;
+}
+
+.gradio-container span.hl[data-label="Person"] span.hl-label {
+    background-color: #10B981 !important;
+    color: #ffffff !important;
+}
+
+.gradio-container span.hl[data-label="Organization"] span.hl-label {
+    background-color: #3B82F6 !important;
+    color: #ffffff !important;
+}
+
+.gradio-container span.hl[data-label="Location"] span.hl-label {
+    background-color: #F97316 !important;
+    color: #ffffff !important;
+}
+
+.gradio-container span.hl[data-label="Miscellaneous"] span.hl-label {
+    background-color: #8B5CF6 !important;
+    color: #ffffff !important;
+}
+
+/* --- Right Sidebar Container & Details --- */
+.sidebar-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.75rem;
+    padding: 0.25rem;
+}
+
+.sidebar-section {
+    border-bottom: 1px solid #F1F5F9;
+    padding-bottom: 1.5rem;
+}
+
+.sidebar-section:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.sidebar-title {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #0F172A;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1rem;
+}
+
+.sidebar-title svg {
+    color: #64748B;
+}
+
+.sidebar-row {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    margin-bottom: 0.6rem;
+    line-height: 1.4;
+}
+
+.sidebar-row:last-child {
+    margin-bottom: 0;
+}
+
+.sidebar-row .label {
+    color: #64748B;
+}
+
+.sidebar-row .value {
+    color: #1E293B;
+    font-weight: 600;
+}
+
+.sidebar-row .value.text-success {
+    color: #10B981;
+}
+
+/* Real-time Dynamic Stats Display */
+.stat-metric-card {
+    background: #F8FAFC;
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-top: 0.5rem;
+}
+
+.stat-metric-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #64748B;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.25rem;
+}
+
+.stat-metric-val {
+    font-size: 1.75rem;
+    font-weight: 800;
+    color: #0F172A;
+    line-height: 1;
+}
+
+.stat-metric-unit {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #64748B;
+    margin-left: 2px;
+}
+
+/* --- Footer Area --- */
+.footer-container {
+    border-top: 1px solid #E2E8F0;
+    padding-top: 1.75rem;
+    margin-top: 3.5rem;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer-left {
+    max-width: 600px;
+}
+
+.footer-desc {
+    font-size: 0.85rem !important;
+    color: #64748B !important;
+    line-height: 1.55 !important;
+    margin: 0 0 0.5rem 0 !important;
+}
+
+.footer-copy {
+    font-size: 0.775rem !important;
+    color: #94A3B8 !important;
+    margin: 0 !important;
+}
+
+.footer-right {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.footer-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: #ffffff;
+    border: 1px solid #E2E8F0;
+    color: #334155;
+    padding: 0.45rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.825rem;
+    font-weight: 600;
+    text-decoration: none !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.footer-btn:hover {
+    background: #F8FAFC;
+    border-color: #CBD5E1;
+    color: #0F172A;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px -1px rgba(15, 23, 42, 0.05);
+}
+
+.footer-btn svg {
+    color: #64748B;
+    transition: color 0.2s ease;
+}
+
+.footer-btn:hover svg {
+    color: #0F172A;
+}
+
+/* --- Layout Animations & Keyframes --- */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse-glow {
+    0%, 100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+    50% {
+        opacity: .6;
+        transform: scale(1.15);
+    }
+}
+
+/* Dynamic Entrance for Results */
+.fade-in-up {
+    animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Custom styles for the table view */
+.gradio-container .table-wrap {
+    border-radius: 10px !important;
+    overflow: hidden !important;
+    border: 1px solid #E2E8F0 !important;
+}
+
+/* ===========================================
+   DATAFRAME / RESULTS TABLE (HTML & AG GRID)
+   =========================================== */
+
+/* Force light theme colors on the table container */
+.gradio-container .table-wrap,
+.gradio-container .ag-theme-alpine,
+.gradio-container .ag-theme-balham,
+.gradio-container .ag-theme-material,
+.gradio-container .ag-theme-gradio,
+.gradio-container .ag-root-wrapper,
+.gradio-container .ag-root {
+    --ag-background-color: #FFFFFF !important;
+    --ag-foreground-color: #0F172A !important;
+    --ag-header-background-color: #F8FAFC !important;
+    --ag-header-foreground-color: #0F172A !important;
+    --ag-border-color: #E2E8F0 !important;
+    --ag-row-border-color: #E2E8F0 !important;
+    --ag-odd-row-background-color: #F8FAFC !important;
+    --ag-hover-color: #F1F5F9 !important;
+    --ag-row-hover-color: #F1F5F9 !important;
+    --ag-selected-row-background-color: #E2E8F0 !important;
+    --ag-data-color: #0F172A !important;
+    
+    background-color: #FFFFFF !important;
+    color: #0F172A !important;
+    border-color: #E2E8F0 !important;
+}
+
+/* 1. AG Grid Specific Overrides (Gradio 5/6) */
+.gradio-container .ag-cell,
+.gradio-container .ag-cell-value {
+    color: #0F172A !important;
+    background-color: transparent !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+}
+
+.gradio-container .ag-header {
+    background-color: #F8FAFC !important;
+    border-bottom: 2px solid #E2E8F0 !important;
+}
+
+.gradio-container .ag-header-row {
+    background-color: #F8FAFC !important;
+}
+
+.gradio-container .ag-header-cell-text {
+    color: #0F172A !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.05em !important;
+}
+
+.gradio-container .ag-row {
+    background-color: #FFFFFF !important;
+    color: #0F172A !important;
+    border-bottom: 1px solid #E2E8F0 !important;
+    transition: background-color 0.15s ease !important;
+}
+
+.gradio-container .ag-row-odd {
+    background-color: #F8FAFC !important;
+}
+
+.gradio-container .ag-row-even {
+    background-color: #FFFFFF !important;
+}
+
+.gradio-container .ag-row:hover,
+.gradio-container .ag-row-hover {
+    background-color: #F1F5F9 !important;
+}
+
+/* 2. HTML Table Specific Overrides (Gradio 4) */
+.gradio-container table {
+    background-color: #FFFFFF !important;
+    border-collapse: collapse !important;
+    width: 100% !important;
+    border: 1px solid #E2E8F0 !important;
+    font-size: 0.9rem !important;
+}
+
+.gradio-container th {
+    background-color: #F8FAFC !important;
+    color: #0F172A !important;
+    font-weight: 700 !important;
+    text-transform: uppercase !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.05em !important;
+    padding: 12px 16px !important;
+    border-bottom: 2px solid #E2E8F0 !important;
+    text-align: left !important;
+}
+
+.gradio-container td {
+    padding: 12px 16px !important;
+    color: #0F172A !important;
+    border-bottom: 1px solid #E2E8F0 !important;
+    background-color: #FFFFFF !important;
+}
+
+.gradio-container tr:nth-child(even) td {
+    background-color: #F8FAFC !important;
+}
+
+.gradio-container tr:hover td {
+    background-color: #F1F5F9 !important;
+}
+
+/* --- Responsive Layout Adjustments --- */
+@media (max-width: 768px) {
+    .hero-container {
+        padding: 1.75rem;
+    }
+    .hero-title {
+        font-size: 1.75rem !important;
+    }
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1.25rem;
+    }
+}
+
+/* ===========================================
+   FIX ALL HIDDEN COLORS (Light Theme)
+=========================================== */
+
+/* Global Text */
+.gradio-container,
+.gradio-container * {
+    color: #0F172A !important;
+}
+
+/* Labels */
+.gradio-container label,
+.gradio-container .block-label,
+.gradio-container .wrap label {
+    color: #334155 !important;
+    font-weight: 600 !important;
+}
+
+/* Textbox */
+.gradio-container textarea,
+.gradio-container input {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+    border: 1px solid #CBD5E1 !important;
+}
+
+.gradio-container textarea::placeholder,
+.gradio-container input::placeholder {
+    color: #94A3B8 !important;
+}
+
+/* Output Textboxes */
+.gradio-container .output-textbox textarea,
+.gradio-container .output-textbox input {
+    background: #FFFFFF !important;
+    color: #0F172A !important;
+}
+
+/* Markdown */
+.gradio-container .prose,
+.gradio-container .prose p,
+.gradio-container .prose span,
+.gradio-container .prose strong,
+.gradio-container .prose h1,
+.gradio-container .prose h2,
+.gradio-container .prose h3 {
+    color: #0F172A !important;
+}
+
+/* Dataframe Styles consolidated above */
+
+/* JSON / Code Blocks */
+.gradio-container pre,
+.gradio-container code {
+    background: #F8FAFC !important;
+    color: #0F172A !important;
+}
+
+/* Statistics cards */
+.stat-metric-card {
+    background: white !important;
+}
+
+.stat-metric-title {
+    color: #64748B !important;
+}
+
+.stat-metric-val {
+    color: #0F172A !important;
+}
+
+/* Generic Outputs */
+.gradio-container .block textarea,
+.gradio-container .block input,
+.gradio-container .block div {
+    color: #0F172A;
+}
+
+/* Accordion */
+.gradio-container details,
+.gradio-container summary {
+    color: #0F172A !important;
+}
+
+/* Radio / Checkbox */
+.gradio-container .wrap label span {
+    color: #334155 !important;
+}
+
+/* Disabled buttons */
+.gradio-container button:disabled {
+    background: #E2E8F0 !important;
+    color: #64748B !important;
+}
+
+/* Force white cards */
+.gradio-container .block {
+    background: #FFFFFF !important;
+}
+
+/* Remove dark backgrounds from Gradio */
+.gradio-container [style*="background"] {
+    color: #0F172A;
+}
+
+/* ===========================================
+   HERO SOCIAL LINKS & COLOR RESTORATION FIXES
+   =========================================== */
+
+.hero-top-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin-bottom: 1.25rem;
+}
+
+.hero-social-links {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.hero-social-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(255, 255, 255, 0.08) !important;
+    border: 1px solid rgba(255, 255, 255, 0.15) !important;
+    color: #FFFFFF !important;
+    padding: 0.35rem 0.75rem !important;
+    border-radius: 6px !important;
+    font-size: 0.75rem !important;
+    font-weight: 600 !important;
+    text-decoration: none !important;
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+.hero-social-btn:hover {
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-color: rgba(255, 255, 255, 0.3) !important;
+    transform: translateY(-1px) !important;
+}
+
+.hero-social-btn svg {
+    color: #FFFFFF !important;
+}
+
+.footer-title {
+    font-size: 0.95rem !important;
+    font-weight: 700 !important;
+    color: #0F172A !important;
+    margin: 0 0 0.25rem 0 !important;
+}
+
+@media (max-width: 768px) {
+    .hero-top-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.75rem;
+    }
+    .hero-social-links {
+        margin-top: 0.25rem;
+    }
+}
+
+/* --- Hero Text Color Restorations --- */
+.hero-container,
+.hero-container *,
+.hero-title,
+.hero-description,
+.badge,
+.badge *,
+.hero-social-btn,
+.hero-social-btn * {
+    color: #FFFFFF !important;
+}
+
+.hero-description {
+    color: #94A3B8 !important;
+}
+
+.badge-accuracy,
+.badge-accuracy * {
+    color: #10B981 !important;
+}
+
+.hero-brand,
+.hero-brand * {
+    color: #10B981 !important;
+}
+
+/* --- Highlight Spans Color Restorations --- */
+.gradio-container span.hl[data-label="Person"],
+.gradio-container span.hl[data-label="Person"] * {
+    color: #065F46 !important;
+}
+
+.gradio-container span.hl[data-label="Organization"],
+.gradio-container span.hl[data-label="Organization"] * {
+    color: #1E40AF !important;
+}
+
+.gradio-container span.hl[data-label="Location"],
+.gradio-container span.hl[data-label="Location"] * {
+    color: #9A3412 !important;
+}
+
+.gradio-container span.hl[data-label="Miscellaneous"],
+.gradio-container span.hl[data-label="Miscellaneous"] * {
+    color: #6B21A8 !important;
+}
+
+/* --- Label Badge Spans Color Restorations --- */
+.gradio-container span.hl-label {
+    color: #FFFFFF !important;
+}
+
+/* --- Legend Dots Color Restorations --- */
+.legend-text {
+    color: #475569 !important;
+}
+
+/* --- Sidebar Success Metrics Restoration --- */
+.sidebar-row .value.text-success {
+    color: #10B981 !important;
+}
+
+
