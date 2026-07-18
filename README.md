@@ -17,7 +17,7 @@ Four different architectures were implemented and compared:
 
 The final deployed model is **DistilBERT**, selected for its superior contextual understanding and state-of-the-art sequence labeling performance.
 
-![Application Demo](assets/ApplicationDemo.mp4)
+![Results](assets/result.png)
 ---
 
 # 📂 Project Workflow
