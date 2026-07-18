@@ -188,6 +188,10 @@ Although all four architectures produced competitive results, **DistilBERT** was
 - Better handling of ambiguous words
 - Faster inference than BERT while maintaining excellent accuracy
 
+Note: The fine-tuned DistilBERT model is not included because it exceeds GitHub's file size limit.
+
+Download it from Hugging Face and place it inside:
+models/distilbert/
 ---
 
 ## 8️⃣ Gradio Web Application
